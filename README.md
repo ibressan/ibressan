@@ -7,11 +7,11 @@
 **Salesforce Developer | Salesforce Especialist | Marketing Cloud**
 
 <!-- TRAILHEAD_STATS_START -->
-🏅 118,950 pontos &nbsp;·&nbsp; 🎖️ 173 badges &nbsp;·&nbsp; 🥾 14 trilhas &nbsp;·&nbsp; 🤖 Agentblazer: Champion &nbsp;·&nbsp; [Trailhead](https://www.salesforce.com/trailblazer/ibressan)
+🏅 119,550 pontos &nbsp;·&nbsp; 🎖️ 180 badges &nbsp;·&nbsp; 🥾 14 trilhas &nbsp;·&nbsp; 🤖 Agentblazer: Champion &nbsp;·&nbsp; [Trailhead](https://www.salesforce.com/trailblazer/ibressan)
 <!-- TRAILHEAD_STATS_END -->
 
 <!-- TRAILHEAD_SKILLS_START -->
-🧠 **Top Skills:** General (49,800) &nbsp;·&nbsp; Apex (27,578) &nbsp;·&nbsp; CRM (8,505) &nbsp;·&nbsp; Visualforce (6,684) &nbsp;·&nbsp; App Logic (5,857)
+🧠 **Top Skills:** General (50,400) &nbsp;·&nbsp; Apex (27,578) &nbsp;·&nbsp; CRM (8,505) &nbsp;·&nbsp; Visualforce (6,684) &nbsp;·&nbsp; App Logic (5,857)
 <!-- TRAILHEAD_SKILLS_END -->
 
 ## About Me
