@@ -285,6 +285,9 @@ def update_readme(
 def main() -> None:
     rank_result = graphql(RANK_QUERY, "GetTrailheadRank", {"slug": SLUG, "hasSlug": True})
     stats = rank_result["data"]["profile"]["trailheadStats"]
+    if stats is None:
+        print("Trailhead API retornou dados vazios para trailheadStats — abortando sem alterar o README.")
+        raise SystemExit(1)
 
     skills_result = graphql(SKILLS_QUERY, "GetEarnedSkills", {"slug": SLUG, "hasSlug": True})
     earned_skills = skills_result["data"]["profile"]["earnedSkills"]
