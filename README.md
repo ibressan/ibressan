@@ -1,17 +1,17 @@
 <div align="center">
 
-<!-- TRAILHEAD_RANK_ICON_START --><img src="https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/ranger.png" width="100" alt="Ranger" /><!-- TRAILHEAD_RANK_ICON_END -->
+<!-- TRAILHEAD_RANK_ICON_START --><img src="https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/double-star-ranger.png" width="100" alt="Double Star Ranger" /><!-- TRAILHEAD_RANK_ICON_END -->
 
-# Igor Bressan <!-- TRAILHEAD_RANK_STATUS_START --><span style="color:#4FC3F7;">(RANGER ⭐)</span><!-- TRAILHEAD_RANK_STATUS_END -->
+# Igor Bressan <!-- TRAILHEAD_RANK_STATUS_START --><span style="color:#4FC3F7;">(DOUBLE RANGER ⭐⭐)</span><!-- TRAILHEAD_RANK_STATUS_END -->
 
 **Salesforce Developer | Salesforce Especialist | Marketing Cloud**
 
 <!-- TRAILHEAD_STATS_START -->
-🏅 119,550 pontos &nbsp;·&nbsp; 🎖️ 180 badges &nbsp;·&nbsp; 🥾 14 trilhas &nbsp;·&nbsp; 🤖 Agentblazer: Champion &nbsp;·&nbsp; [Trailhead](https://www.salesforce.com/trailblazer/ibressan)
+🏅 122,500 pontos &nbsp;·&nbsp; 🎖️ 207 badges &nbsp;·&nbsp; 🥾 14 trilhas &nbsp;·&nbsp; 🤖 Agentblazer: Champion &nbsp;·&nbsp; [Trailhead](https://www.salesforce.com/trailblazer/ibressan)
 <!-- TRAILHEAD_STATS_END -->
 
 <!-- TRAILHEAD_SKILLS_START -->
-🧠 **Top Skills:** General (50,400) &nbsp;·&nbsp; Apex (27,578) &nbsp;·&nbsp; CRM (8,505) &nbsp;·&nbsp; Visualforce (6,684) &nbsp;·&nbsp; App Logic (5,857)
+🧠 **Top Skills:** General (53,350) &nbsp;·&nbsp; Apex (27,578) &nbsp;·&nbsp; CRM (8,505) &nbsp;·&nbsp; Visualforce (6,684) &nbsp;·&nbsp; App Logic (5,857)
 <!-- TRAILHEAD_SKILLS_END -->
 
 ## About Me
